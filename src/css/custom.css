@@ -1,0 +1,82 @@
+/**
+ * Global theme: modern tech/SaaS look — deep navy/teal palette,
+ * Space Grotesk for headings, Inter for body text.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  --ifm-color-primary: #0d9488;
+  --ifm-color-primary-dark: #0c8579;
+  --ifm-color-primary-darker: #0b7c71;
+  --ifm-color-primary-darkest: #09665d;
+  --ifm-color-primary-light: #0ea399;
+  --ifm-color-primary-lighter: #0faca1;
+  --ifm-color-primary-lightest: #14c3b7;
+
+  --ifm-font-family-base: 'Inter', system-ui, -apple-system, sans-serif;
+  --ifm-heading-font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --ifm-heading-font-weight: 600;
+  --ifm-code-font-size: 92%;
+  --ifm-line-height-base: 1.65;
+
+  --ifm-navbar-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --ifm-navbar-height: 4rem;
+
+  --site-bg-surface: #f8fafc;
+  --site-border-subtle: #e2e8f0;
+  --site-navy-900: #0b1324;
+  --site-navy-800: #111c34;
+  --site-navy-700: #16213f;
+  --docusaurus-highlighted-code-line-bg: rgba(13, 148, 136, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #2dd4bf;
+  --ifm-color-primary-dark: #1fcab3;
+  --ifm-color-primary-darker: #16bda6;
+  --ifm-color-primary-darkest: #129b89;
+  --ifm-color-primary-light: #45d9c6;
+  --ifm-color-primary-lighter: #5cdfce;
+  --ifm-color-primary-lightest: #8ce9dd;
+
+  --ifm-background-color: var(--site-navy-900);
+  --ifm-background-surface-color: var(--site-navy-800);
+  --site-bg-surface: var(--site-navy-800);
+  --site-border-subtle: #243355;
+  --docusaurus-highlighted-code-line-bg: rgba(45, 212, 191, 0.15);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.01em;
+}
+
+.navbar {
+  backdrop-filter: saturate(180%) blur(8px);
+}
+
+.navbar__title {
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 700;
+}
+
+.markdown h1:first-child {
+  margin-bottom: 1.25rem;
+}
+
+.markdown table {
+  display: table;
+  width: 100%;
+}
+
+.markdown table th {
+  background: var(--site-bg-surface);
+}
+
+.card {
+  border: 1px solid var(--site-border-subtle);
+}
+
+.footer--dark {
+  --ifm-footer-background-color: var(--site-navy-900);
+}

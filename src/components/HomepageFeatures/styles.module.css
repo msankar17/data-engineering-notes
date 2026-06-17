@@ -1,0 +1,55 @@
+.features {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem 0 4rem;
+  width: 100%;
+}
+
+.sectionSubtitle {
+  text-align: center;
+  color: var(--ifm-color-emphasis-600);
+  margin-bottom: 2.5rem;
+}
+
+.card {
+  height: 100%;
+  padding: 1.75rem 1.75rem 1.5rem;
+  border-radius: 14px;
+  border: 1px solid var(--site-border-subtle);
+  background: var(--ifm-background-surface-color);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.12);
+  border-color: var(--ifm-color-primary);
+}
+
+.iconBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  color: #ffffff;
+  background: linear-gradient(135deg, #0d9488, #0e7490);
+}
+
+.cardTitle {
+  margin-bottom: 0.75rem;
+}
+
+.cardList {
+  margin-bottom: 0;
+  padding-left: 1.1rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.cardList li {
+  margin-bottom: 0.35rem;
+}

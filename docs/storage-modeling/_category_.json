@@ -1,0 +1,8 @@
+{
+  "label": "Storage & Data Modeling",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Choosing a datastore, file formats, and a deep dive into Snowflake's architecture."
+  }
+}

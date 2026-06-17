@@ -1,0 +1,12 @@
+meta:
+  label: Meta
+  description: Notes about this site itself.
+architecture:
+  label: Architecture
+  description: Thoughts on data platform and pipeline architecture.
+leadership:
+  label: Leadership
+  description: Notes on leading data engineering teams and programs.
+cloud:
+  label: Cloud
+  description: AWS, Databricks, Snowflake, and Azure in practice.

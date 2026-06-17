@@ -1,0 +1,8 @@
+{
+  "label": "Governance & Security",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Securing a cloud data platform and the data governance disciplines that keep it trustworthy."
+  }
+}

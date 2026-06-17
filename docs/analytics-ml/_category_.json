@@ -1,0 +1,8 @@
+{
+  "label": "Analytics & ML",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Query engines, machine learning building blocks, and visualization tools."
+  }
+}
