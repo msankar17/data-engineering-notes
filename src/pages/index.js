@@ -3,13 +3,13 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
-import HomepageFeatures from '@site/src/components/HomepageFeatures';
+import FeaturedWriting from '@site/src/components/FeaturedWriting';
 import styles from './index.module.css';
 
 const stats = [
-  {number: '20+', label: 'Years in program & data engineering leadership'},
-  {number: '125+', label: 'Onshore & offshore engineers led across programs'},
-  {number: '2', label: 'AWS certifications — Solutions Architect & Data Analytics Specialty'},
+  {number: '20+ years', label: 'Exploring the data engineering landscape'},
+  {number: 'Published author', label: '"Data Wrangling on AWS" (Packt), plus deep dives on the AWS Big Data & Database blogs'},
+  {number: 'AWS re:Invent co-presenter', label: 'Part of the team behind a real-time AI audio translator built for global teams'},
 ];
 
 function HomepageHeader() {
@@ -18,15 +18,15 @@ function HomepageHeader() {
       <div className="container">
         <div className={styles.heroInner}>
           <div className={styles.heroText}>
-            <span className={styles.badge}>● Data Engineering &amp; Cloud</span>
+            <span className={styles.badge}>● Data Enthusiast · AI Focus</span>
             <Heading as="h1" className={styles.heroTitle}>
               Sankar Sundaram
             </Heading>
             <p className={styles.heroSubtitle}>
-              Data Engineering Leader &middot; AWS Cloud Consultant &middot;
-              Program Manager. 20+ years turning strategic data pipeline,
-              data quality, and analytics programs into shipped, reliable
-              platforms.
+              I'm drawn to the full data engineering landscape &mdash; from
+              how raw data is captured and moved, to how it's shaped, stored,
+              governed, and ultimately put to work in AI. This site is where
+              I think out loud about it.
             </p>
             <div className={styles.buttons}>
               <Link
@@ -69,7 +69,7 @@ export default function Home() {
   return (
     <Layout
       title="About"
-      description="Sankar Sundaram — Data Engineering leader and AWS cloud consultant. 20+ years leading strategic data pipeline, data quality, and analytics programs.">
+      description="Sankar Sundaram — data enthusiast with an AI focus, exploring the data engineering landscape end to end. Author of Data Wrangling on AWS.">
       <HomepageHeader />
       <main>
         <section className={clsx('container margin-vert--lg', styles.aboutSection)}>
@@ -77,36 +77,50 @@ export default function Home() {
             <div className="col col--8 col--offset-2">
               <Heading as="h2">About me</Heading>
               <p>
-                I'm a Program Manager with over 20 years of experience leading
-                strategic data programs, with a focus on data pipelines, data
-                quality, and analytics. I've grown and run data engineering
-                initiatives end to end &mdash; from architecture and vendor
-                selection through delivery &mdash; while leading global teams
-                that average 25+ associates onshore and 100+ offshore.
+                I'm a data enthusiast with a particular focus on AI &mdash;
+                less interested in any single tool than in how an entire
+                data platform fits together: ingestion, processing, storage,
+                governance, and the analytics and AI layers that everything
+                else exists to support. That curiosity is what this site is
+                built around.
               </p>
               <p>
-                I'm an avid learner. Alongside my program management work,
-                I've kept my technical skills current in analytics and AWS
-                cloud, earning the{' '}
-                <strong>AWS Certified Solutions Architect</strong> and{' '}
-                <strong>AWS Certified Data Analytics &ndash; Specialty</strong>{' '}
-                certifications. I like getting into the technical and domain
-                details when it matters, and I pride myself on building
-                solutions to real customer problems while motivating and
-                growing the people on my team.
+                That breadth comes from 20+ years leading strategic data
+                pipeline, data quality, and analytics programs, including
+                global teams spanning both onshore and offshore associates.
+                Leading at that scale forced me to stay technical rather than
+                purely managerial &mdash; I still get into the architecture
+                and the details, and I've kept my hands-on skills current
+                through the AWS Certified Solutions Architect and AWS
+                Certified Data Analytics &ndash; Specialty certifications.
               </p>
               <p>
-                This site is where I organize what I've learned &mdash; a
-                running knowledge base on data ingestion, processing, storage,
-                governance, and the cloud platforms (AWS, Databricks,
-                Snowflake, Azure) that data engineering teams build on. Use
+                That AI focus isn't just theoretical &mdash; at{' '}
+                <strong>AWS re:Invent</strong>, I co-presented with my team a
+                live translator app we designed and built that converts a
+                speaker's audio into another language in real time, so
+                globally distributed teams can collaborate without a
+                language barrier slowing them down.
+              </p>
+              <p>
+                I've also written about this work directly: I'm the author
+                of <strong>Data Wrangling on AWS</strong>, and I've
+                co-written deep technical walkthroughs on the official AWS
+                Big Data and AWS Database blogs. You'll find them below.
+              </p>
+              <p>
+                This site is where I keep organizing what I learn &mdash; a
+                running knowledge base on data ingestion, processing,
+                storage, governance, and the cloud platforms (AWS,
+                Databricks, Snowflake, Azure) that data engineering teams
+                build on, plus a blog for shorter, more current thinking. Use
                 the <strong>Data Engineering Notes</strong> link above to
                 browse it.
               </p>
             </div>
           </div>
         </section>
-        <HomepageFeatures />
+        <FeaturedWriting />
       </main>
     </Layout>
   );

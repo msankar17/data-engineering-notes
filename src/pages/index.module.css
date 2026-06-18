@@ -153,9 +153,11 @@
 
 .statNumber {
   font-family: var(--ifm-heading-font-family);
-  font-size: 1.9rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
   font-weight: 700;
   color: #5eead4;
+  margin-bottom: 0.3rem;
 }
 
 .statLabel {
